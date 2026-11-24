@@ -1,17 +1,19 @@
 ---
-description: 查詢學習者使用 Adobe Learning Manager 模型情境協定伺服器可以做些什麼，以及哪些 MCP 工具支援各項功能
+description: 查詢學習者使用 Adobe Learning Manager 模型情境協定伺服器可以做些什麼，以及哪些工具支援各項功能。
 jcr-language: en_us
 title: 模型上下文協定伺服器的學習工具
 exl-id: 4509b984-d0ba-4b7e-a0bb-803aa235fd1e
-source-git-commit: 05691364449234a4782e2de5d4752c7b277f5fd4
+source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '394'
 ht-degree: 0%
 ---
 
 # 模型上下文協定伺服器的學習工具
 
-所有功能在學習者連線後，都會以已登入的學習者身份執行。 請求只會回傳該學習者在 Adobe Learning Manager 中能存取的內容。 欲了解更多資訊，請參閱 [「Connect your AI Client](/help/migrated/learners/feature-summary/connect-ai-client-to-alm-learner.md) 」。
+## 概觀
+
+所有功能在學習者連線後，都會以已登入的學習者身份執行。 請求只會回傳該學習者在 Adobe Learning Manager 中能存取的內容。 了解更多關於 [連接您的 AI 客戶端](/help/migrated/learners/feature-summary/connect-ai-client-to-alm-learner.md)的方法。
 
 ## 學習者能力
 
@@ -25,19 +27,17 @@ ht-degree: 0%
 
 ## 支援的 MCP 工具
 
-Learner Assistant MCP 伺服器提供以下面向學習者的工具。
+Adobe Learning Manager MCP 伺服器提供以下學習工具。
 
-| **MCP 工具** | **目的** | **支援功能** |
-|----|----|----|
-| 搜尋 | 搜尋可用的學習內容 | 搜尋學習內容 |
-| 取得報名 | 擷取學習者報名資訊 | 查看報名資料 |
-| 接聽專員 | 利用學習內容回答問題 | 提出學習問題 |
-| 取得使用者 | 為每個請求識別已登入的學習者 | 所有功能 |
-| 取得學習物件 | 擷取學習物件的詳細資訊，例如描述與持續時間 | 搜尋學習內容，查看報名紀錄 |
-| 生成學習路徑 | 建立推薦的學習路徑 | 生成學習路徑 |
-| 儲存學習路徑 | 儲存已產生的學習路徑 | 儲存學習路徑 |
+| **工具名稱** | **描述** |
+|----|----|
+| search_learning_items | 在目錄中搜尋課程、學習路徑、證照、工作輔助工具、徽章、技能、目錄及標籤。 依學習者狀態、技能、標籤、目錄、授課格式、價格及語言篩選。 主題問題請使用answer_learning_content_question。 範例：「初學者 Python 課程」。 |
+| list_my_learning_enrollments | 列出學習者已註冊、進行中及已完成的課程、學習路徑、證照及工作輔助資料，並附上州別、進度及截止日期。 依學習物件類型或完成狀態篩選。 結果會先顯示最近的登記人數。 舉例：「什麼快到期？」 |
+| get_learning_object | 透過 ID 取得課程、學習路徑、認證或工作輔助的完整細節，並可選擇包含實例、技能及子學習物件。 從search_learning_items或list_my_learning_enrollments取得身份證。 |
+| get_my_learning_profile | 取得學習者的個人資料，包括帳戶與經理的詳細資料。 報名與進度請使用list_my_learning_enrollments。 |
+| answer_learning_content_question | 回答關於學習內容的問題，並以學習材料為基礎，並引用原始學習物件。 總結一個學習對象，或將兩個並列比較內容、深度、先決條件與受眾。 要尋找或列出內容，請使用 search_learning_items 或 list_my_learning_enrollments。 範例：「請解釋我在網路課程中涵蓋的 TCP 與 UDP 的區別。」 |
+| personalized_learning_path | 推薦符合學習者目標、主題與需求的課程。 儲存已核准的路徑至學習者帳戶。 列出已儲存的路徑，或依 ID 取得該路徑的詳細資訊與路徑。 |
 
 >[!IMPORTANT]
 >
 >工具名稱僅供參考，且會依客戶實作而有所不同。
-
