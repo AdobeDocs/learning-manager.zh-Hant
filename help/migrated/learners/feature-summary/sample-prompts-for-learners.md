@@ -13,7 +13,7 @@ ht-degree: 0%
 
 在 Claude 或 ChatGPT Enterprise 中使用這些提示來搜尋課程、查詢報名情況並建立學習路徑。
 
-先連接您的 AI 客戶端。 了解更多關於將您的 [AI 客戶端與 Adobe Learning Manager](/help/migrated/learners/feature-summary/connect-ai-client-to-alm-learner.md) 連接的方法。 每個提示都會對應到學習者工具參考](/help/migrated/learners/feature-summary/learner-tools-reference.md)中的[某個工具。
+先連接您的 AI 客戶端。 了解更多關於將您的 [AI 客戶端與 Adobe Learning Manager](/help/migrated/learners/feature-summary/connect-ai-client-to-alm-learner.md) 連接的方法。 每個提示都會對應到學習者工具參考[&#128279;](/help/migrated/learners/feature-summary/learner-tools-reference.md)中的某個工具。
 
 >[!TIP]
 >
