@@ -3,9 +3,9 @@ description: 為您的組織設定一次模型情境協定（MCP）伺服器，�
 jcr-language: en_us
 title: 設定 Adobe Learning Manager MCP 伺服器
 exl-id: b5d2c08e-a11e-4f55-9ba5-a652a9575678
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 47770f784e9f88684c19d6c72cf08b1f36e859fe
 workflow-type: tm+mt
-source-wordcount: '2095'
+source-wordcount: '2089'
 ht-degree: 0%
 ---
 
@@ -78,7 +78,7 @@ MCP 伺服器始終具有學習者範圍，因此沒有可選擇的範圍。
 **注意：** 當客戶重新構answer_learning_content_question工具的回答與格式化時，所提出問題的冗長程度也會有所改變。
 
 1. 在 Claude 中，前往 **「自訂** \> **連接器**」。
-2. 選取新增&#x200B;**&#x200B;**（+），然後選擇&#x200B;**新增自訂連接器**。
+2. 選取新增&#x200B;****（+），然後選擇&#x200B;**新增自訂連接器**。
 3. 輸入連接器詳細資訊，然後選擇 **「繼續**」：
 
    1. **名稱：** 輸入學習者熟悉的名稱，例如 Adobe Learning Manager。
@@ -103,7 +103,7 @@ MCP 伺服器始終具有學習者範圍，因此沒有可選擇的範圍。
 1. 在 Claude 中，以組織擁有者或擁有管理連接器權限的成員身分登入。
 2. 前往 **「組織設定** 」\ > **連接器**。
 3. 選擇 **新增**，將滑鼠移至 **自訂**，然後選擇 **「網頁**」。
-4. 輸入名稱與 MCP 伺服器 URL，然後依&#x200B;**&#x200B;**&#x200B;照前述步驟第 4 和第 5 步驟設定驗證與 **OAuth 用戶端**。
+4. 輸入名稱與 MCP 伺服器 URL，然後依&#x200B;****&#x200B;照前述步驟第 4 和第 5 步驟設定驗證與 **OAuth 用戶端**。
 5. 選擇 **新增**。
 
 連接器現已可供您的組織使用。 每位成員選擇「 **連線** 」，並以自己的帳號登入 Learning Manager。
@@ -135,7 +135,7 @@ MCP 伺服器始終具有學習者範圍，因此沒有可選擇的範圍。
    
    通常你不需要更改 OAuth 端點。 如果 ChatGPT 要求，請使用：Auth URL [https://\[alm-host\]/oauth/o/authorize](https://[alm-host]/oauth/o/authorize)、Token URL [https://\[alm-host\]/oauth/token](https://[alm-host]/oauth/token)、Registration URL empty、Resource [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp)、scope learner:write。
 
-8. 選擇&#x200B;**「我了解並想繼續」，然後點選**「建立&#x200B;**&#x200B;**」。
+8. 選擇&#x200B;**「我了解並想繼續」，然後點選**「建立&#x200B;****」。
 9. 在「連線&#x200B;**」**&#x200B;視窗中，點選&#x200B;**「繼續**」並登入 ALM。視窗應顯示 *「已由您的管理員*&#x200B;核准」。
 10. 將外掛提供給工作區中的目標使用者使用。
 
@@ -182,29 +182,29 @@ MCP 伺服器會提供下列工具。 所有這些程式都以已登入學習者
 </thead>
 <tbody>
 <tr>
-<td>僅限search_learning_itemsread</td>
+<td>search_learning_items</td>
 <td>在目錄中搜尋課程、學習路徑、認證、工作輔助工具、徽章、技能、目錄及標籤。 篩選條件：類型、學習者狀態、技能、標籤、目錄、交付格式、價格及語言。 每頁最多回傳 10 個結果。</td>
 <td>「初學者 Python 課程」<br />「免費法語課堂訓練」</td>
 </tr>
 <tr>
-<td>僅限list_my_learning_enrollmentsread</td>
+<td>list_my_learning_enrollments</td>
 <td>列出學員已註冊、進行中及已完成的學習，並附有狀態、進度及截止日期。 最近一次則預設優先註冊。</td>
 <td>「我報名的是什麼？」<br />
 「什麼快到期了？」<br />
 「我完成的訓練」</td>
 </tr>
 <tr>
-<td>僅限get_learning_objectread</td>
+<td>get_learning_object</td>
 <td>依 ID 取得課程、學習路徑、認證或工作輔助的完整細節，並可選擇性包含實例、技能及子項目。</td>
 <td>「告訴我更多關於第二道菜的事。」</td>
 </tr>
 <tr>
-<td>僅限get_my_learning_profileread</td>
+<td>get_my_learning_profile</td>
 <td>取得學習者的 ALM 設定檔，包括帳戶與經理。</td>
 <td>「我在 ALM 的經理是誰？」</td>
 </tr>
 <tr>
-<td>answer_learning_content_questionuses AI 製作團隊</td>
+<td>answer_learning_content_question</td>
 <td>使用 ALM 學習助理回答有關課程主題的問題，並以課程內容為基礎並附有引用。 回傳助理用於後續問題的對話 ID。</td>
 <td>「解釋我的網路課程中涵蓋的 TCP 與 UDP 的差異」</td>
 </tr>
@@ -237,7 +237,7 @@ Claude 和 ChatGPT 會自動發現這些。 這些資料是為需要手動輸入
 | 授權網址 | [https://\[alm-host\]/oauth/o/authorize](https://[alm-host]/oauth/o/authorize) |
 | 權杖 URL | [https://\[alm-host\]/oauth/token](https://[alm-host]/oauth/token) |
 | 重新整理網址 | [https://\[alm-host\]/oauth/token/refresh](https://[alm-host]/oauth/token/refresh) |
-| 授權伺服器基底 | [https://\[alm-host](https://[alm-host])\] |
+| 授權伺服器基底 | [https://\[alm-host\]](https://[alm-host]) |
 | 資源 | [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp) |
 | 範圍 | 學習者:write |
 
