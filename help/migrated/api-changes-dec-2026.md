@@ -3,9 +3,9 @@ description: 了解如何使用論壇訂閱設定與訂閱者 API 來設定摘�
 jcr-language: en_us
 title: 2026 年 11 月的 API 變更
 exl-id: 9b2d3856-810c-4352-bf18-667f698d4d70
-source-git-commit: 84a1a66a1307fafff76526169bd2c8c534bdd538
+source-git-commit: 030a9e5a75f26d10140d086ec7f00c293fe68641
 workflow-type: tm+mt
-source-wordcount: '9744'
+source-wordcount: '9743'
 ht-degree: 1%
 ---
 
@@ -149,7 +149,7 @@ PATCH /primeapi/v2/boardSubscriptionSettings
 
 ### 請求機構 {#request-body-update-settings}
 
-請以與建立 API 相同的格式傳送您想要變更的屬性：`notifyNewPost`、 `notifyComment`&#x200B;`notifyReply`&#x200B;`digestFrequencyHours`和 。您未傳送的屬性會保留其目前的值。 關於每個屬性的說明，請參閱 [「建立帳戶層級設定](#api-create-settings)的 API」。
+請以與建立 API 相同的格式傳送您想要變更的屬性：`notifyNewPost`、 `notifyComment``notifyReply``digestFrequencyHours`和 。您未傳送的屬性會保留其目前的值。 關於每個屬性的說明，請參閱 [「建立帳戶層級設定](#api-create-settings)的 API」。
 
 ### 範例請求 {#example-request-update-settings}
 
@@ -493,7 +493,7 @@ curl -X POST \
 
 | 現況 | 意義 |
 |---|---|
-| 207 | 多重狀態。 請求已處理，回應中列出每位使用者`added`&#x200B;`failed`的結果。 |
+| 207 | 多重狀態。 請求已處理，回應中列出每位使用者`added``failed`的結果。 |
 | 400 | 一個一般的錯誤請求錯誤。 |
 | 401 | 請求缺少有效憑證，或因憑證無效而被拒絕存取。 |
 | 404 | 所要求的資源，例如黑板，卻找不到。 |
@@ -531,7 +531,7 @@ curl -X POST \
 
 #### 回應格式
 
-批量訂閱會回傳 HTTP 207 多重狀態，並對每個使用者都有`added`&#x200B;`failed`結果，如範例[回應](#example-response-subscribe-users)所示。
+批量訂閱會回傳 HTTP 207 多重狀態，並對每個使用者都有`added``failed`結果，如範例[回應](#example-response-subscribe-users)所示。
 
 #### 常見的驗證失敗
 
@@ -743,25 +743,25 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 **回應機構**
 
-&lbrace;
+{
 
-「連結」：&lbrace;
+「連結」：{
 
 “self”： “[https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10&amp;filter.loTypes=course&amp;sort=dateEnrolled&amp;includeHierarchicalEnrollments=false&amp;includeMultiInstanceEnrollments=true](https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page%5blimit%5d=10&filter.loTypes=course&sort=dateEnrolled&includeHierarchicalEnrollments=false&includeMultiInstanceEnrollments=true)”，
 
 “next”： “[https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10&amp;filter.loTypes=course&amp;sort=dateEnrolled&amp;includeHierarchicalEnrollments=false&amp;includeMultiInstanceEnrollments=true&amp;page\[cursor\]=eyJjb3Vyc2VNdWx0aSI6MCwiam9iQWlkIjowLCJjb3Vyc2UiOjEwLCJsZWFybmluZ1Byb2dyYW0iOjAsImNlcnRpZmljYXRpb24iOjB9](https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page%5blimit%5d=10&filter.loTypes=course&sort=dateEnrolled&includeHierarchicalEnrollments=false&includeMultiInstanceEnrollments=true&page%5bcursor%5d=eyJjb3Vyc2VNdWx0aSI6MCwiam9iQWlkIjowLCJjb3Vyc2UiOjEwLCJsZWFybmluZ1Byb2dyYW0iOjAsImNlcnRpZmljYXRpb24iOjB9)”
 
-&rbrace;,
+},
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：15067_30122_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “完成截止日期”：「2026-02-24T10:50:45.000Z」，
 
@@ -775,73 +775,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 「state」：「PENDING_APPROVAL」
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：15067”，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：15067_30122”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：15067_30122_41715_1_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：1108800_1997400_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “enrollmentSource”： “SELF_ENROLL”，
 
@@ -853,73 +853,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 「state」：「PENDING_APPROVAL」
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “ID”：「course：1108800」，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：1108800_1997400”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：1108800_1997400_2174574_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：2027668_3707328_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “enrollmentSource”： “MGR_APPROVAL”，
 
@@ -931,73 +931,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 「state」：「PENDING_APPROVAL」
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2027668”，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2027668_3707328”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：2027668_3707328_2665897_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：2030067_3709862_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “enrollmentSource”： “MGR_APPROVAL”，
 
@@ -1009,73 +1009,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 「state」：「PENDING_APPROVAL」
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2030067”，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2030067_3709862”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：2030067_3709862_2668467_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：3081896_5749155_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “enrollmentSource”： “MGR_APPROVAL”，
 
@@ -1087,81 +1087,81 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 「state」：「PENDING_APPROVAL」
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：3081896”，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：3081896_5749155”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：3081896_5749155_3737554_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：3081896_5749155_3737555_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：2037893_3717940_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “enrollmentSource”： “MGR_APPROVAL”，
 
@@ -1173,73 +1173,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 「state」：「PENDING_APPROVAL」
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2037893”，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2037893_3717940”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：2037893_3717940_3676856_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：3049434_5713130_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “完成截止日期”：「2020-05-05T18:29:59.000Z」，
 
@@ -1253,73 +1253,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 「state」：「PENDING_APPROVAL」
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：3049434”，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：3049434_5713130”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：3049434_5713130_3693595_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：2001397_3679403_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “enrollmentSource”： “MGR_APPROVAL”，
 
@@ -1331,73 +1331,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 「state」：「PENDING_APPROVAL」
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2001397”，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2001397_3679403”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：2001397_3679403_2635974_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：2037862_3717900_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “enrollmentSource”： “MGR_APPROVAL”，
 
@@ -1409,73 +1409,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 「state」：「PENDING_APPROVAL」
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2037862”，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2037862_3717900”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：2037862_3717900_3676816_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 “id”： “course：2037837_3717863_3400468”，
 
 “type”： “learningObjectInstanceEnrollment”，
 
-“屬性”： &lbrace;
+“屬性”： {
 
 “完成截止日期”：「2020-02-29T18:29:59.000Z」，
 
@@ -1489,69 +1489,69 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 “state”： “其他”
 
-&rbrace;,
+},
 
-「關係」：&lbrace;
+「關係」：{
 
-「學習者」：&lbrace;
+「學習者」：{
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “3400468”，
 
 “type”： “user”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“learningObject”： &lbrace;
+“learningObject”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2037837”，
 
 “type”： “learningObject”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loInstance”： &lbrace;
+“loInstance”： {
 
-“data”： &lbrace;
+“data”： {
 
 “id”： “course：2037837_3717863”，
 
 “type”： “learningObjectInstance”
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-“loResourceGrades”： &lbrace;
+“loResourceGrades”： {
 
-“data”： \&lbrack;
+“data”： \[
 
-&lbrace;
+{
 
 “id”： “course：2037837_3717863_3597363_0_3400468”，
 
 “type”： “learningObjectResourceGrade”
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
 ## 學習路徑註冊的最後存取日期 {#api-last-access-date-lp-enrollment}
 
@@ -2064,7 +2064,7 @@ curl -X POST 'https://learningmanagerstage1.adobe.com/ctr/xtsas/<connectionId>/e
 2. 用 Zoom 帳號登入資料打電話 `POST /ctr/authcred/uuid/20012` 。
 3. 使用連接器名稱、相同的憑證字串以及同步排程進行呼叫 `POST /ctr/app/esconnect` 。 從回應中讀取連線 ID。
 4. 以可以使用該連線的使用者群組和自訂角色進行通話 `PUT /ctr/xtsa/{connectionId}/access` 。
-5. 撥打時設定`POST /ctr/xtsas/{connectionId}/enable`&#x200B;`val`為 `true` 或`false`，以啟用或停用連線。接著打電話 `GET /ctr/xtsas` 確認 `enabled` 旗標，確認州份。
+5. 撥打時設定`POST /ctr/xtsas/{connectionId}/enable``val`為 `true` 或`false`，以啟用或停用連線。接著打電話 `GET /ctr/xtsas` 確認 `enabled` 旗標，確認州份。
 6. 若要稍後更改認證，請使用連線 ID 重複步驟 2 和 3。
 
 ## 公開目錄搜尋 API 參考資料
@@ -2076,14 +2076,14 @@ API 僅回傳透過公開目錄提供的學習物件。
 ### 開始之前
 
 1. 管理員會啟用公開目錄並選擇要公開的目錄。
-2. 從「設定>公開目錄&#x200B;**>**&#x200B;資料傳送&#x200B;**」複製**&#x200B;搜尋服務 URL **&#x200B;**。 **&#x200B;**&#x200B;它包含你的環境、帳號 ID 和 UUID。
+2. 從「設定>公開目錄&#x200B;**>**&#x200B;資料傳送&#x200B;**」複製**&#x200B;搜尋服務 URL ****。 ****&#x200B;它包含你的環境、帳號 ID 和 UUID。
 3. 將您的前端 **網域新增至「允許列出的網域**」。 如果你透過自訂或無頭前端傳送內容，這是必要的。
 
 #### 基礎 URL 與端點
 
 每個端點都使用以下基礎 URL。 從搜尋服務 URL **欄位複製它**。不要用手來建造。
 
-[https://{host}/almsearch/api/v1/{env}//{accountId}/&lbrace;uuid](https://{host}/almsearch/api/v1/{env}/{accountId}/&lbrace;uuid)
+[https://{host}/almsearch/api/v1/{env}/{accountId}/{uuid}](https://{host}/almsearch/api/v1/{env}/{accountId}/{uuid})
 
 | **Path 參數** | **類型** | **描述** |
 |----|----|----|
@@ -2576,7 +2576,7 @@ curl --request POST "$BASE_URL/searchfilters"
 | 平均評分 | 數量 | 課程與學習路徑的平均評分。 請參閱 [使用說明](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#usage-notes)。 |
 | 評分計數 | 整數 | 課程與學習路徑的評分數量。 |
 | thumbnailImageUrl | string | 縮圖網址。 |
-| loInstances | 位置陣列[&#128279;](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#loinstance) | 範例，包括課程、學習路徑和認證。 為了工作輔助資料，省略了。 |
+| loInstances | 位置陣列[](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#loinstance) | 範例，包括課程、學習路徑和認證。 為了工作輔助資料，省略了。 |
 | 目錄資訊 | 目錄資訊陣 [列](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#cataloginfo) | 包含學習物件的目錄。 |
 | 城市 | 字串陣列 | 城市，為了課程。 該物業名稱為單數。 |
 | 推薦角色 | 物件陣列 | 推薦角色：ID、姓名、等級。 若為空則省略。 |
@@ -2704,4 +2704,4 @@ API 不會對每一次失敗都用同一種錯誤格式。 有些失敗會回傳
 * **結果都是空白。** 結果空了並不代表什麼都不符。 HTTP 200 查詢失敗可能導致結果為空。
 * **那些沒有人居住的田野。** 像 bannerImageUrl、catalogLabels 以及實例的註冊與完成截止日期等欄位目前不會回傳。 不要再在上面再建構。
 * **環境單元。** env 是路徑的一部分，但它不會改變 API 回傳哪些資料。
-* **服務網址與網域。** 請使用「資料傳送」區段中的&#x200B;**&#x200B;**&#x200B;搜尋服務網址&#x200B;**。**&#x200B;只有「允許列出&#x200B;**網域」中的**&#x200B;網域才能從前端呼叫端點。
+* **服務網址與網域。** 請使用「資料傳送」區段中的&#x200B;****&#x200B;搜尋服務網址&#x200B;**。**&#x200B;只有「允許列出&#x200B;**網域」中的**&#x200B;網域才能從前端呼叫端點。
