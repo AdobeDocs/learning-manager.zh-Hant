@@ -6,9 +6,9 @@ exl-id: b5cbe224-e3ee-4ac2-8d9b-95249044dfa6
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: 7d6fa2ad2d13520f97c81108ed545e6b7060ff3b
+source-git-commit: be7170bc8e384e0084eaa62b6f31ac0332bac6b5
 workflow-type: tm+mt
-source-wordcount: '7129'
+source-wordcount: '7122'
 ht-degree: 0%
 ---
 # Adobe Learning Manager 的基本設定
@@ -400,15 +400,13 @@ Adobe Learning Manager 有特定的產品術語用來定義學習物件，例如
 >
 >某些類型的訓練，例如定期取得的認證與經理核准的課程，則無法購買。
 
-## 在 Adobe Learning Manager 中啟用自動組隊功能
+### 自動組隊，適用於團隊提交 {#enable-auto-team-formation}
 
 在管理員設定中啟用自動組隊功能，讓 Adobe Learning Manager 群組在每個課程實例開始前就將學習者註冊為團隊。
 
 此設定為選用。 團隊提交即使沒有它也能運作，講師也可以手動建立團隊。
 
 當您啟用此帳戶設定時，Adobe Learning Manager 會在每個課程實例開始前的固定天數，自動將已報名的學習者分組到團隊中。 此設定預設為關閉。 作者可以調整課程時間表，講師仍可手動建立團隊。
-
-### 開啟自動隊伍陣型
 
 1. 在系統管理員應用程式中，選擇 **「設定** 」> **「一般**」。
 
@@ -428,7 +426,7 @@ Adobe Learning Manager 有特定的產品術語用來定義學習物件，例如
 
 此設定僅適用於具有團隊式檔案提交模組且有實例開始日期的課程。
 
-## 變更如何影響課程
+#### 變更如何影響課程
 
 當您變更此設定時，變更僅適用於儲存後建立的課程。 現有課程會維持發佈時的配置，不論自動組隊是否開啟，且保持賽程。 例如，如果你在三月開啟這個設定，二月建立的課程不會收到，三月或之後建立的課程則會。
 

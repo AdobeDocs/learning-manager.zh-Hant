@@ -6,9 +6,9 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: b05fc0d33acf0b594a64f3ad4aa9a5c8e570ab30
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '4748'
+source-wordcount: '4825'
 ht-degree: 1%
 ---
 
@@ -88,6 +88,12 @@ Adobe Learning Manager 現已與 Adobe Experience Manager 資產整合，讓作�
 ### 講師核准或自動完成
 
 作者現在可以選擇檔案提交是否需要講師核准或自動完成。 此設定與評估計畫無關。
+
+## NRPS 的 LTI 支援
+
+Adobe Learning Manager 現在可透過學習工具互通性中可選的名稱與角色配置服務端點讀取自訂學習者屬性。 它也會讀取發射請求中的訊息。 像國家或城市這類屬性會儲存在可分組的個人檔案欄位中。 啟動參數需要一個必要的前綴，以便 Adobe Learning Manager 能辨識它們。 有些學習系統，例如 Moodle，並不支援此端點。 請參閱整合文件了解更多。
+
+[了解更多](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 ## 學習助理的情境協定模型伺服器
 

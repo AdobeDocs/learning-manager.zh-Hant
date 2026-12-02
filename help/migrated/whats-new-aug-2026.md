@@ -3,7 +3,7 @@ description: 了解 Adobe Learning Manager 2026 年 8 月版本中的新功能�
 jcr-language: en_us
 title: Adobe Learning Manager 2026 年 8 月版本的新功能
 exl-id: da46f186-3ff3-422a-af49-31c7405fd584
-source-git-commit: 123ab618e2e052ef63800463be939de93b5eb99f
+source-git-commit: fea5a3eb1eddc5622c70103374f8b705a6b75534
 workflow-type: tm+mt
 source-wordcount: '2644'
 ht-degree: 0%
@@ -228,7 +228,7 @@ Report Builder 為管理員提供一個彈性且自助式的報告工具，超�
 |---|---|
 | **MQA：最新分數與最高分數比較** | 對於多次嘗試的模組，作者現在可以選擇在學習者成績單中記錄最新或最高嘗試分數，並用於成績簿計算。 「最新」是現有的預設值，且在未設定時仍維持不變。 欲了解更多資訊，請參閱 [Gradebook for Authors](/help/migrated/authors/feature-summary/alm-author-gradebook.md#configurescoresettingsmultipleattempts)。 |
 | **內容庫中的內容預覽** | 作者現在可以在內容庫中直接預覽已上傳的內容檔案，然後再將它們加入課程。 了解更多關於 [預覽內容庫](/help/migrated/authors/feature-summary/content-library.md#previewcontentlibrary)的資訊。 |
-| **增量使用者報告** | 新的基於 API 的使用者報告僅回傳自上次請求以來建立或修改的使用者，藉此減少使用自動化使用者同步工作流程的大型帳戶資料傳輸。 了解更多關於增量使用者報告的資訊[&#128279;](/help/migrated/incremental-user-report.md)。 |
+| **增量使用者報告** | 新的基於 API 的使用者報告僅回傳自上次請求以來建立或修改的使用者，藉此減少使用自動化使用者同步工作流程的大型帳戶資料傳輸。 了解更多關於增量使用者報告的資訊[&#128279;](/help/migrated/api-changes-august-2026.md#incremental-user-report)。 |
 | **Fluidic Player 新增 11 種語言** | 流體播放器現在支援 11 種額外語言，包括由右到左（RTL）腳本的支援。 了解更多關於 Fluidic Player[&#128279;](/help/migrated/learners/feature-summary/fluidic-player.md) 的資訊。 |
 | **LTI 模組遷移** | 現有的 LTI 1.1 模組現在可透過遷移工具遷移至 LTI 1.3。 了解更多關於 [模組](/help/migrated/integration-admin/feature-summary/migration-manual.md#migrationofltimodules) LTI 遷移的資訊。 |
 | **電子郵件建構器：支援富文本編輯器** | Adobe Learning Manager 中的電子郵件範本現在支援富文字格式、附件及自訂自動化。 了解更多關於 Email Builder[&#128279;](/help/migrated/administrators/feature-summary/email-builder.md) 的資訊。 |

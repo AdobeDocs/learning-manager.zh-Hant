@@ -1,22 +1,28 @@
 ---
-description: 在 Adobe Learning Manager 中建立、編輯及刪除模型情境協定伺服器，讓學習者能從 AI 用戶端取得學習內容
+description: 在 Adobe Learning Manager 中建立、管理並退役模型情境協定伺服器，讓 AI 用戶端能安全地存取您的學習者訓練內容。
 jcr-language: en_us
 title: 設定模型上下文協定伺服器
 exl-id: 3130c36d-e63e-4cd6-b0ed-561371b9b261
-source-git-commit: 05691364449234a4782e2de5d4752c7b277f5fd4
+source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
 workflow-type: tm+mt
-source-wordcount: '672'
+source-wordcount: '694'
 ht-degree: 0%
 ---
 
 # 設定模型上下文協定伺服器
 
-作為管理員，你建立伺服器，複製其憑證，然後交給 AI 用戶端管理員，由他完成連線。 您可以隨時重新訪問伺服器，編輯它、更新工具、複製其憑證、變更狀態或刪除它。
+## 概觀
+
+每台 MCP 伺服器都會註冊一個 OAuth 2.0 用戶端應用程式，授權 AI 用戶端代表您的學習者行事。 作為管理員，你建立伺服器並複製其憑證，然後交給 AI 客戶端管理員，由他完成連線。 您可以隨時回訪伺服器，編輯它、精細工具描述、複製其憑證或刪除它。
+
+>[!NOTE]
+>
+>伺服器僅對具有學習者角色的使用者提供讀取權限。
 
 ## 建立 MCP 伺服器
 
 1. 以管理員身分登入 Adobe Learning Manager。
-2. 請前往 **AI 的學習** \> **MCP 伺服器**。
+2. 在 Learning **>** MCP 伺服器&#x200B;**中導航至** AI。
 3. 選擇「 **新增 MCP 伺服器**」。
 4. 輸入伺服器詳細資訊，包括描述。
 
@@ -25,21 +31,21 @@ ht-degree: 0%
    * **URL：** 輸入您的公司或應用程式 URL。
    * **重新導向網域：** 輸入每個將連線的 AI 用戶端網域，例如 [http://\*.chatgpt.com](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.chatgpt.com) 或 [http://\*.claude.ai](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.claude.ai)。 此欄位為必填欄位。
 
-     ![](/help/migrated/administrators/feature-summary/assets/configure-mcp-admin1.png)
+   ![](assets/2_Administrator--Configure-MCP-image1.png)
 
 5. 選擇「 **下一步**」。
-6. 在「可用工具&#x200B;**」**&#x200B;頁面，檢視伺服器所提供的學習工具。為 MCP 工具提供詳細、具情境性且具目的性的描述。 撰寫良好的工具說明有助於相容 MCP 的用戶端更準確地發現並調用適當的工具。 包含工具的用途、支援的任務、預期輸入及典型使用情境。 清晰且簡潔的說明，能提升工具選擇與整體使用者體驗，當學習者與 AI 助理互動時。
+6. 在「可用工具&#x200B;**」**&#x200B;頁面，檢視伺服器所提供的學習工具。為 MCP 工具提供詳細、具情境性且具目的性的描述。為每個工具提供詳細且具情境性的描述。 精確的描述有助於 MCP 相容的用戶端選擇並呼叫適當的工具。 請說明工具的用途、支援的任務、預期輸入及典型使用情境。
 
-   ![](assets/configure-mcp-admin2.png)
+   ![](assets/2_Administrator--Configure-MCP-image2.png)
 
    為每個工具選擇「 **檢視** 」，以查看判斷工具何時被選取及工具反應的指示。
 
-   ![](assets/configure-mcp-admin3.png)
+   ![](assets/2_Administrator--Configure-MCP-image3.png)
 
 7. 在左側導覽窗格中選擇 **用戶端認證** 。
 8. 複製 **MCP 端點 URL**、 **用戶端 ID** 及 **祕密金鑰**。 在每個值旁選擇 **「複製** 」。
 
-   ![](assets/configure-mcp-admin4.png)
+   ![](assets/2_Administrator--Configure-MCP-image4.png)
 
 9. 選擇 **「關閉**」。
 
@@ -56,11 +62,11 @@ ht-degree: 0%
 1. 在「可用工具&#x200B;**」**&#x200B;頁面上，選擇&#x200B;**工具的「動作**」選單。
 2. 選擇 **MCP 工具配置** \> **編輯**。
 
-   ![](assets/configure-mcp-admin5.png)
+   ![](assets/2_Administrator--Configure-MCP-image5.png)
 
 3. 在 **「編輯工具** 」對話框中，更新 **「說明/說明**」。
 
-   ![](assets/configure-mcp-admin6.png)
+   ![](assets/2_Administrator--Configure-MCP-image6.png)
 
 4. 在「範例提示」**下**，編輯提示。若要新增提示，請選擇 **「新增另一個範例**」。
 5. 選擇「 **儲存**」。
@@ -69,14 +75,14 @@ ht-degree: 0%
 
 ## 編輯 MCP 伺服器
 
-1. 在學習&#x200B;**\>** MCP 伺服器&#x200B;**中選擇** AI。
+1. 在學習&#x200B;**>** MCP 伺服器&#x200B;**中選擇** AI。
 2. 選擇伺服器名稱。
 3. 選擇 **「編輯**」。
 4. 更新應用程式詳細資料&#x200B;**頁面上的**&#x200B;欄位，然後儲存您的變更。
 
 ## 刪除 MCP 伺服器
 
-1. 在學習&#x200B;**\>** MCP 伺服器&#x200B;**中選擇** AI。
+1. 在學習&#x200B;**>** MCP 伺服器&#x200B;**中選擇** AI。
 2. 在伺服器列中，選擇 **「動作** 」選單。
 3. 選擇 **「刪除**」。
 4. 在確認對話框中，選擇 **「刪除**」。
@@ -94,12 +100,12 @@ ht-degree: 0%
 建立一台新伺服器，並將新的憑證提供給你的 AI 客戶端管理員。
 
 **AI 客戶端使用了錯誤的工具。**
-檢視您更改的任何工具描述。 請使用 **重設功能** 還原原始文字。
+檢視您更改的任何工具描述。 選擇 **「重設」** 以還原原始文字。
 
 ## 最佳實務
 
-* 除非有特定理由要更改，否則請保留原始工具描述。
-* 如果要編輯，請寫清楚且具體的工具說明和範例提示。
+* 除非有特定理由要更改，否則請保留原始工具說明。
+* 編輯工具時，請寫出具體且明確的工具描述和範例提示。
 * 請妥善儲存秘密金鑰，並只與您的 AI 客戶端管理員分享。
-* 為每個 AI 應用程式建立獨立伺服器，這樣你可以刪除其中一個而不影響其他應用程式。
+* 為每個 AI 應用程式建立獨立伺服器，這樣你可以撤銷其中一個而不會影響其他應用程式。
 * 在刪除伺服器之前，請確認沒有任何 AI 應用程式依賴該伺服器。
