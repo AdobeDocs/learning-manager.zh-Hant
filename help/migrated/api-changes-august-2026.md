@@ -966,7 +966,7 @@ Adobe Learning Manager 維護一個最後修改的時間戳，當使用者的追
 
 >[!NOTE]
 >
->確保所有`startDateTime``endDateTime`分頁請求在單一匯出執行時保持一致。在分頁中途更改日期視窗會導致結果不一致。
+>確保所有`startDateTime`&#x200B;`endDateTime`分頁請求在單一匯出執行時保持一致。在分頁中途更改日期視窗會導致結果不一致。
 
 ### 限制
 
