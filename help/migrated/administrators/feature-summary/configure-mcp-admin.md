@@ -3,9 +3,9 @@ description: 在 Adobe Learning Manager 中建立、管理並退役模型情境�
 jcr-language: en_us
 title: 設定模型上下文協定伺服器
 exl-id: 3130c36d-e63e-4cd6-b0ed-561371b9b261
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '694'
+source-wordcount: '740'
 ht-degree: 0%
 ---
 
@@ -22,30 +22,30 @@ ht-degree: 0%
 ## 建立 MCP 伺服器
 
 1. 以管理員身分登入 Adobe Learning Manager。
-2. 在 Learning **>** MCP 伺服器&#x200B;**中導航至** AI。
+2. 在 MCP **伺服器**&#x200B;學習> **AI**&#x200B;課程。
 3. 選擇「 **新增 MCP 伺服器**」。
 4. 輸入伺服器詳細資訊，包括描述。
 
    * **伺服器名稱：** 輸入最多 50 個字元的名稱。
    * **說明：** 輸入最多 150 個字元的簡短描述。
    * **URL：** 輸入您的公司或應用程式 URL。
-   * **重新導向網域：** 輸入每個將連線的 AI 用戶端網域，例如 [http://\*.chatgpt.com](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.chatgpt.com) 或 [http://\*.claude.ai](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.claude.ai)。 此欄位為必填欄位。
+   * **重新導向網域：** 輸入每個將連接的 AI 用戶端的 HTTPS 網域，每行輸入一個網域。 例如，輸入 https://chatgpt.com 或 https://claude.ai。 只輸入網域，不輸入完整的回調 URL，且不包含路徑或查詢參數。 此欄位為必填欄位。
 
-   ![](assets/2_Administrator--Configure-MCP-image1.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image1.png)
 
 5. 選擇「 **下一步**」。
 6. 在「可用工具&#x200B;**」**&#x200B;頁面，檢視伺服器所提供的學習工具。為 MCP 工具提供詳細、具情境性且具目的性的描述。為每個工具提供詳細且具情境性的描述。 精確的描述有助於 MCP 相容的用戶端選擇並呼叫適當的工具。 請說明工具的用途、支援的任務、預期輸入及典型使用情境。
 
-   ![](assets/2_Administrator--Configure-MCP-image2.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image2.png)
 
    為每個工具選擇「 **檢視** 」，以查看判斷工具何時被選取及工具反應的指示。
 
-   ![](assets/2_Administrator--Configure-MCP-image3.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image3.png)
 
 7. 在左側導覽窗格中選擇 **用戶端認證** 。
 8. 複製 **MCP 端點 URL**、 **用戶端 ID** 及 **祕密金鑰**。 在每個值旁選擇 **「複製** 」。
 
-   ![](assets/2_Administrator--Configure-MCP-image4.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image4.png)
 
 9. 選擇 **「關閉**」。
 
@@ -62,16 +62,16 @@ ht-degree: 0%
 1. 在「可用工具&#x200B;**」**&#x200B;頁面上，選擇&#x200B;**工具的「動作**」選單。
 2. 選擇 **MCP 工具配置** \> **編輯**。
 
-   ![](assets/2_Administrator--Configure-MCP-image5.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image5.png)
 
 3. 在 **「編輯工具** 」對話框中，更新 **「說明/說明**」。
 
-   ![](assets/2_Administrator--Configure-MCP-image6.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image6.png)
 
 4. 在「範例提示」**下**，編輯提示。若要新增提示，請選擇 **「新增另一個範例**」。
 5. 選擇「 **儲存**」。
 
-若要將工具恢復到原始文字，請選取 **該工具的「動作** 」選單，然後選擇 **MCP 工具設定** \> **重設**。
+若要將工具恢復原始文字，請選取 **該工具的「動作** 」選單，然後選擇 **MCP 工具設定** > **「重設**」。
 
 ## 編輯 MCP 伺服器
 
@@ -101,6 +101,9 @@ ht-degree: 0%
 
 **AI 客戶端使用了錯誤的工具。**
 檢視您更改的任何工具描述。 選擇 **「重設」** 以還原原始文字。
+
+**在安裝過程中選擇「下一步」會回傳「不要提供任何路徑或查詢參數」。**
+在應用程式詳細資料頁面勾選**「重新導向網域」。**&#x200B;將任何完整的回調 URL 替換為其 HTTPS 網域。 例如，將 https://claude.ai/api/mcp/auth_callback 替換為 https://claude.ai。 移除所有查詢參數，然後繼續安裝。
 
 ## 最佳實務
 

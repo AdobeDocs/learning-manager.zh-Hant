@@ -6,7 +6,7 @@ exl-id: b5cbe224-e3ee-4ac2-8d9b-95249044dfa6
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: be7170bc8e384e0084eaa62b6f31ac0332bac6b5
+source-git-commit: f087a34e49c4bb160e5a92797415abc637ff5934
 workflow-type: tm+mt
 source-wordcount: '7122'
 ht-degree: 0%
@@ -110,7 +110,7 @@ Adobe Learning Manager 允許您根據課程是自學模組還是講師主導的
    b. **[!UICONTROL Recurrence]**：選擇提醒的頻率（例如，每週）。
    c. **[!UICONTROL For]**：指定提醒將被傳送的總持續時間（以週為單位）（例如，4 週）。
 
-3. **[!UICONTROL &#x200B; Save the reminder]**：選取藍色勾選圖示以儲存新的提醒設定。 如果需要，您可以重複此步驟以新增更多提醒。
+3. **[!UICONTROL  Save the reminder]**：選取藍色勾選圖示以儲存新的提醒設定。 如果需要，您可以重複此步驟以新增更多提醒。
 
    ![替代文字](../settings/assets/Picture7.png)
 
@@ -402,27 +402,26 @@ Adobe Learning Manager 有特定的產品術語用來定義學習物件，例如
 
 ### 自動組隊，適用於團隊提交 {#enable-auto-team-formation}
 
-在管理員設定中啟用自動組隊功能，讓 Adobe Learning Manager 群組在每個課程實例開始前就將學習者註冊為團隊。
+在管理員設定中啟用自動組隊功能，讓 Adobe Learning Manager 在每個課程實例開始前，將學習者分組加入團隊。
 
-此設定為選用。 團隊提交即使沒有它也能運作，講師也可以手動建立團隊。
+此設定為選用。 團隊提交即使沒有 APP，也能正常運作，講師也可以手動建立團隊。
 
-當您啟用此帳戶設定時，Adobe Learning Manager 會在每個課程實例開始前的固定天數，自動將已報名的學習者分組到團隊中。 此設定預設為關閉。 作者可以調整課程時間表，講師仍可手動建立團隊。
+啟用此帳戶設定後，Adobe Learning Manager 會在每個課程實例開始前的固定天數，將已註冊的學習者自動分組到團隊中。 此設定預設為關閉。 作者可以調整課程排程，講師仍可手動建立團隊。
 
 1. 在系統管理員應用程式中，選擇 **「設定** 」> **「一般**」。
-
-1. 在 **「團隊基礎提交的自動組隊」區段**&#x200B;中，選擇 **「編輯**」。 此選項預設為停用狀態。
+2. 在 **「團隊基礎提交的自動組隊」區段**&#x200B;中，選擇 **「編輯**」。 此選項預設為停用狀態。
 
    ![一般設定](assets/Group-Team-submission-and-rubric-based-assessments-image1.png "中的自動球隊組成區段自動球隊組成區段")
 
-1. 勾選「 **啟用** 」核取方塊。
+3. 勾選「 **啟用** 」核取方塊。
 
    ![啟用自動組](assets/Group-Team-submission-and-rubric-based-assessments-image2.png "隊核取方塊 啟用核取方塊")
 
-1. 在「團隊組建排程」欄位&#x200B;**中，輸入「建立團隊**」欄位的天數&#x200B;**。**&#x200B;該值必須為 0 或以上。 此欄位為必填欄位。
+4. 在「團隊組建排程」欄位&#x200B;**中，輸入「建立團隊**」欄位的天數&#x200B;**。**&#x200B;該值必須為 0 或以上。 此欄位為必填欄位。
 
    ![在球隊陣容排程](assets/Group-Team-submission-and-rubric-based-assessments-image3.png "中建立隊伍欄位 團隊陣容排程")
 
-1. 選擇「 **儲存**」。
+5. 選擇「 **儲存**」。
 
 此設定僅適用於具有團隊式檔案提交模組且有實例開始日期的課程。
 
