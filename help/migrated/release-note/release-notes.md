@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
-source-wordcount: '40385'
+source-wordcount: '40448'
 ht-degree: 0%
 ---
 # Adobe Learning Manager 發行說明
@@ -77,15 +77,15 @@ Live Hub 現支援最多 5,000 名與會者的場次、多語言隱藏字幕及�
 
 [了解更多](/help/migrated/administrators/feature-summary/safe-exam-browser.md)
 
-**非登入功能增強功能：** Learning Manager 現在可在不要求使用者登入的情況下，受控地存取學習內容。
+**未登入體驗強化：** Adobe Learning Manager 推出「公開目錄」，一個集中式設定頁面，讓管理員管理學習內容的公開存取權，並控制未登入訪客、搜尋引擎及 AI 助理如何發現學習方案。
 
-* **無需登入即可使用內容：** 管理員可為帳戶開啟或關閉未登入存取權限。 作者可以讓整門課程或特定模組無需登入即可使用。 學習路徑與認證遵循其中課程的設定。 僅支援自學進度的內容。
-* **公開目錄：** 管理員可選擇哪些目錄會出現在公共學院中。
-* **搜尋引擎與 AI 助理的發現（測試版）：** 公共學院可由搜尋引擎與 AI 助理發現。 每個學院都有自己的網站地圖和robots.txt，Learning Manager 會自動產生 meta 標題、meta 描述和結構化資料。 此功能需要在原生 Adobe Learning Manager 上建立自訂網域。
+先前供整合管理員使用的訓練資料存取（TDA）連接器已被淘汰，其功能現可在公開目錄設定中使用。  管理員可以在公開目錄設定中管理允許清單中的網域、資料擷取，以及從資料傳遞中搜尋服務端點。
 
->[!NOTE]
->
->本專題的文件將很快公開。
+**公開目錄的運作方式**
+
+* 管理員可從進階設定啟用公開目錄，選擇要在公共學院中顯示的目錄，並控制搜尋引擎與 AI 助理如何發現公開學習頁面。 Adobe Learning Manager 也支援透過自動產生的網站地圖、robots.txt 檔案及結構化資料來進行可探索性。 查看 [「未登入體驗](../administrators/feature-summary/non-logged-in-experience.md) 」以取得更多資訊。
+* 作者可以創建並管理可透過公開目錄提供的學習內容。 請參閱 [「建立未登入課程](/help/migrated/authors/feature-summary/non-logged-in-course.md) 」以取得更多資訊。
+* 學習者可以在不登入的情況下探索公開可用的學習內容，並透過搜尋引擎與 AI 助理發掘相關的學習機會。 無需登入[&#128279;](../learners/feature-summary/non-logged-in-course-learners.md)即可瀏覽探索課程以獲取更多資訊。
 
 **虛擬教練：** Virtual Coach 是一款由 AI 驅動的角色扮演與教練解決方案，讓學習者能練習逼真的職場對話。 它支援九種語言，可以作為獨立的作業輔助工具使用，也可以嵌入課程中。
 

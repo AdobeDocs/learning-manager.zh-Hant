@@ -3,9 +3,9 @@ description: 授權您的 AI 客戶端存取一次 Adobe Learning Manager，以�
 jcr-language: en_us
 title: 將您的 AI 客戶端連接到 Adobe Learning Manager
 exl-id: dfb3d08d-405d-468c-9126-71a345815d5c
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 4dd14225ae90a344f9090e7a415077c3b449240b
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '271'
 ht-degree: 0%
 ---
 
@@ -19,11 +19,11 @@ ht-degree: 0%
 2. 在連接器清單中找到 Adobe Learning Manager 連接器。
 3. 選擇 **「連線**」。
 4. 驗證連線並在系統提示時提供您的 Adobe Learning Manager 帳戶資料。
-5. 問一個關於你學習的問題。 想獲得點子，請進一步了解 [學習者範例](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md)提示。
+5. 問一個關於你學習的問題。 如需靈感，請參閱 [「學習者](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md)範例提示」。
 
 >[!NOTE]
 >
->你只需驗證一次。 您的請求會以您自己的權限執行，因此您只能看到在 Adobe Learning Manager 中能存取的內容。
+>你只需驗證一次。 您的請求會以您自己的權限執行，因此您只能看到在 Adobe Learning Manager 中能存取的內容。 關於學習內容的問題，在措辭、格式與細節程度上，可能與 Adobe Learning Manager 學習助理中的答案有所不同。 你的 AI 客戶端會根據自己的模型和指示撰寫顯示的答案。 這是預期中的行為。
 
 ## 疑難排解
 

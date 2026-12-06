@@ -3,23 +3,24 @@ description: 將 Adobe Learning Manager 擴展至 Claude、ChatGPT Enterprise �
 jcr-language: en_us
 title: Adobe Learning Manager 模型情境協定伺服器
 exl-id: 8d0a25a6-1301-4f68-8db7-e3b1d3ff6537
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '765'
+source-wordcount: '792'
 ht-degree: 0%
 ---
 
 # Adobe Learning Manager 模型情境協定伺服器
 
+## 概觀
+
 模型上下文協議（MCP）是一項開放標準，讓 AI 客戶端能夠發現並調用外部工具。 Adobe Learning Manager MCP 伺服器將 Adobe Learning Manager 學習工具提供給任何相容 MCP 的用戶端，例如自訂企業代理程式、Claude 或 ChatGPT Enterprise。 學習者可從已使用的客戶中取得訓練與進度，而學習內容與紀錄則保留在 Adobe Learning Manager 中。
 
 ## 運作方式
 
-學習者向 AI 客戶端發送自然語言請求。 用戶端選擇最相關的學習工具，並使用學習者的 OAuth 存取權杖呼叫 MCP 伺服器。 Adobe Learning Manager 以該學習者身份執行工具並回傳結果，客戶則撰寫最終回應。
-
-每一通電話都承載學習者的身份。 因此，學習者只能擷取他們已被允許存取的內容與紀錄。
-
-AI 用戶端呼叫 MCP 伺服器，MCP 會將每個請求導向匹配的學習者工具。
+* 學習者向 AI 客戶端發送自然語言請求。 用戶端選擇最相關的學習工具，並使用學習者的 OAuth 存取權杖呼叫 MCP 伺服器。 Adobe Learning Manager 以該學習者身份執行工具並回傳結果，客戶則撰寫最終回應。
+* 每一通電話都承載學習者的身份。 因此，學習者只能擷取他們已被允許存取的內容與紀錄。
+* AI 用戶端呼叫 MCP 伺服器，MCP 會將每個請求導向匹配的學習者工具。
+* 對於學習內容的問題，客戶的模型與說明可能會改變顯示答案的措辭、格式及細節程度，與 Adobe Learning Manager 學習助理相比。
 
 ## 學習者能力
 
@@ -30,7 +31,7 @@ AI 用戶端呼叫 MCP 伺服器，MCP 會將每個請求導向匹配的學習�
 * 在學習內容中獲得有根基的答案。
 * 根據他們的目標生成個人化的學習路徑，並儲存下來。
 
-完整清單請參閱 **學習工具參考**。
+完整清單請參閱[「學習者工具參考」。](/help/migrated/learners/feature-summary/learner-tools-reference.md)
 
 ## 客戶與合作夥伴教育
 
@@ -51,7 +52,7 @@ AI 用戶端呼叫 MCP 伺服器，MCP 會將每個請求導向匹配的學習�
 
 ## 員工教育
 
-已經使用 AI 客戶端（例如 Claude）的員工，也能在那裡取得學習資訊。 例如，員工可以檢查分配的學習、檢視報名、尋找主題課程或要求學習路徑，而無需切換到 Adobe Learning Manager。 如需範例請求，請進一步了解 [學習者範例](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md)提示。
+已經使用 AI 客戶端（例如 Claude）的員工，也能在那裡取得學習資訊。 例如，員工可以檢查分配的學習、檢視報名、尋找主題課程或要求學習路徑，而無需切換到 Adobe Learning Manager。 如需範例請求，請參閱 [學習者](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md)範例提示。
 
 這種做法讓員工能夠：
 
@@ -73,7 +74,7 @@ AI 用戶端呼叫 MCP 伺服器，MCP 會將每個請求導向匹配的學習�
 
 設定分為三個角色。
 
-* **管理員：** 在 Adobe Learning Manager 中建立 MCP 用戶端應用程式並加以管理。 了解更多關於 [設定 MCP 伺服器](/help/migrated/administrators/feature-summary/configure-mcp-admin.md)的資訊。
+* **管理員：** 在 Adobe Learning Manager 中建立 MCP 用戶端應用程式並加以管理。 請參閱設定 [MCP 伺服器](/help/migrated/administrators/feature-summary/configure-mcp-admin.md)。
 * **AI 用戶端管理員：** 將伺服器新增至組織的企業 AI 用戶端，例如 Claude 或 ChatGPT Enterprise。
 * **學習者：** 在 AI 用戶端選擇 **Connect** ，驗證連線並提供其 Adobe Learning Manager 帳戶資料。
 

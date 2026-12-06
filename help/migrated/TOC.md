@@ -3,9 +3,9 @@ user-guide-title: Adobe Learning Manager 指南
 breadcrumb-title: Learning Manager
 user-guide-description: Adobe Learning Manager 文件
 nudge: true
-source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
+source-git-commit: a5927951997c5901a39d8c8c040d9996eca4435f
 workflow-type: tm+mt
-source-wordcount: '1941'
+source-wordcount: '1948'
 ht-degree: 1%
 ---
 
@@ -67,6 +67,7 @@ ht-degree: 1%
     * [活動場域](/help/migrated/administrators/feature-summary/active-fields.md)
   * [啟用安全考試瀏覽器](./administrators/feature-summary/safe-exam-browser.md)
   * [新增教室位置](administrators/feature-summary/classroom.md)
+  * [Adobe Learning Manager 中的非登入學習](/help/migrated/administrators/feature-summary/non-logged-in-experience.md)
   * [建立課程實例與學習路徑](administrators/feature-summary/courses.md)
   * [團體（團隊）提交與評分標準式評量](/help/migrated/administrators/feature-summary/team-submissions-and-rubrics.md)
   * [模組存取時間控制](/help/migrated/administrators/feature-summary/module-access-time-control.md)
@@ -88,7 +89,6 @@ ht-degree: 1%
       * [概觀](/help/migrated/administrators/feature-summary/experience-builder/customization-overview.md)
       * [自訂體驗建構器](/help/migrated/administrators/feature-summary/experience-builder/customization-experience-builder.md)
     * [Experience Builder 的指引與限制](/help/migrated/administrators/feature-summary/experience-builder/experience-builder-guidelines.md)
-    * [未在 Experience Builder 中登錄的經驗](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md)
     * [使用未登入的選單網址進行自我註冊](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-menu-url-self-registration.md)
   * 設定 {#settings}
     * [概觀](/help/migrated/administrators/feature-summary/settings/settings-overview.md)
@@ -170,7 +170,6 @@ ht-degree: 1%
   * [技能與技能領域對應](administrators/feature-summary/curation-skills.md)
   * [原生擴充性](administrators/feature-summary/native-extensibility.md)
   * [多重登記](administrators/feature-summary/multiple-enrollment.md)
-  * [學習者未登入體驗](administrators/feature-summary/non-logged-in-experience-learners.md)
   * [學習計畫](administrators/feature-summary/learning-programs.md)
   * [產品術語](administrators/feature-summary/product-terminology.md)
 * 整合管理員 {#integration}
@@ -226,6 +225,7 @@ ht-degree: 1%
   * [使用者登入](authors/feature-summary/user-login.md)
   * [內容庫](authors/feature-summary/content-library.md)
   * [建立、修改及發佈課程](authors/feature-summary/courses.md)
+  * [建立未登入課程](./authors/feature-summary/non-logged-in-course.md)
   * [使用 Safe Exam Browser 建立課程](./authors/feature-summary/create-a-course-with-safe-exam-browser.md)
   * [建立學習路徑](/help/migrated/authors/feature-summary/create-learning-path.md)
   * [型錄](authors/feature-summary/catalogs.md)
@@ -311,6 +311,7 @@ ht-degree: 1%
   * [登入](learners/feature-summary/user-login.md)
   * [設定檔設定](learners/feature-summary/settings.md)
   * [型錄](learners/feature-summary/catalogs.md)
+  * [在公開目錄中探索課程](../migrated/learners/feature-summary/non-logged-in-course-learners.md)
   * 虛擬教練 {#virtualcoach}
     * [用虛擬教練練習角色扮演](learners/feature-summary/virtual-coach/practice-role-play-with-virtual-coach.md)
     * [了解您的虛擬教練績效報告](learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md)
