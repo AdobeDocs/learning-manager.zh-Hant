@@ -145,7 +145,7 @@ Adobe Learning Manager 中的多語言影片文字軌（VTT）支援，讓作者
 
 透過 ALM 的等效與替代課程，提供無阻礙的學習體驗，並消除重複訓練。 這項新功能允許管理員設定單向（替代）或雙向（等效）規則，完成一次訓練後，另一項訓練可自動獲得交替完成。 這項功能旨在簡化大型學習生態系，確保學習者跳過已掌握的內容，組織大幅減少管理支援工單、消除手動覆寫，並維持更乾淨、更準確的學習者紀錄。
 
-請參閱[](/help/migrated/administrators/feature-summary/alternates-equivalence.md)「等效與替代」以取得更多資訊。
+請參閱[&#128279;](/help/migrated/administrators/feature-summary/alternates-equivalence.md)「等效與替代」以取得更多資訊。
 
 ## 講師的 QR 碼，例如報名與出席
 

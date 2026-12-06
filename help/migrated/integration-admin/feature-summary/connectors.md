@@ -28,7 +28,7 @@ Adobe Learning Manager（ALM）提供一套完整的連接器套件，使得與�
 
 >[!NOTE]
 >
->隨著 Adobe Learning Manager 2022 年 11 月版本的發布，Zoom 已於 2023](https://developers.zoom.us/docs/internal-apps/s2s-oauth/) 年 6 月停止使用 [JWT 驗證。因此，搭配 JWT 的 Zoom 連接器將持續運作至上述日期，但我們建議使用者建立伺服器對伺服器的 OAuth 應用程式，以取代帳戶中的此功能。 任何新連線預設都會啟用 Zoom OAuth 驗證。
+>隨著 Adobe Learning Manager 2022 年 11 月版本的發布，Zoom 已於 2023[&#128279;](https://developers.zoom.us/docs/internal-apps/s2s-oauth/) 年 6 月停止使用 JWT 驗證。因此，搭配 JWT 的 Zoom 連接器將持續運作至上述日期，但我們建議使用者建立伺服器對伺服器的 OAuth 應用程式，以取代帳戶中的此功能。 任何新連線預設都會啟用 Zoom OAuth 驗證。
 
 ## 連接器類別
 

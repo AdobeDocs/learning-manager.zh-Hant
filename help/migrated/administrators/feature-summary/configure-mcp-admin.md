@@ -103,7 +103,7 @@ ht-degree: 0%
 檢視您更改的任何工具描述。 選擇 **「重設」** 以還原原始文字。
 
 **在安裝過程中選擇「下一步」會回傳「不要提供任何路徑或查詢參數」。**
-在應用程式詳細資料頁面勾選**「重新導向網域」。**&#x200B;將任何完整的回調 URL 替換為其 HTTPS 網域。 例如，將 https://claude.ai/api/mcp/auth_callback 替換為 https://claude.ai。 移除所有查詢參數，然後繼續安裝。
+在應用程式詳細資料頁面勾選&#x200B;**「重新導向網域」。**&#x200B;將任何完整的回調 URL 替換為其 HTTPS 網域。 例如，將 https://claude.ai/api/mcp/auth_callback 替換為 https://claude.ai。 移除所有查詢參數，然後繼續安裝。
 
 ## 最佳實務
 

@@ -109,7 +109,7 @@ Adobe Learning Manager 的公開代理人卡宣稱三種不同的技能。 每�
 | 場地 | 內容 |
 | --- | --- |
 | `name` | `almLearnerAssistant` |
-| `supportedInterfaces[]` | 每個協定版本只有一個項目，每個條目為 `url`、 （`JSONRPC``protocolBinding`） 和 `protocolVersion` （ `0.3``1.0` 和 ）。目前兩個項目都指向相同的 URL;請選擇符合您客戶版本的那一個。 |
+| `supportedInterfaces[]` | 每個協定版本只有一個項目，每個條目為 `url`、 （`JSONRPC`&#x200B;`protocolBinding`） 和 `protocolVersion` （ `0.3`&#x200B;`1.0` 和 ）。目前兩個項目都指向相同的 URL;請選擇符合您客戶版本的那一個。 |
 | `capabilities` | `streaming: true`, `extendedAgentCard: true`. 推播通知並未被宣傳。 |
 | `defaultInputModes` | `text/plain`， （ `application/json` JSON 用於 [學習物件參照](#entities)） |
 | `defaultOutputModes` | `text/plain` （結構化資料如引用以 JSON 資料部分形式提供） |
@@ -138,14 +138,14 @@ Adobe Learning Manager 的公開代理人卡宣稱三種不同的技能。 每�
 | 技能列表 | 學習助理能做什麼的一般描述 | 僅為學習者帳戶啟用的功能 |
 | 使用它用於 | 登入前的發現 | 決定學習者登入後要提供哪些功能 |
 
-擴展卡中的技能`id`、`name`、 `description``tags` `examples`可能與公用卡不同，且不同帳號間也可能有所不同。這是預料之中的。 認證後，使用擴充卡，不要硬編碼公卡上的技能ID。 技能不管怎樣都是資訊性的：請求總是送到同一個端點，由代理程式負責路由。
+擴展卡中的技能`id`、`name`、 `description`&#x200B;`tags` `examples`可能與公用卡不同，且不同帳號間也可能有所不同。這是預料之中的。 認證後，使用擴充卡，不要硬編碼公卡上的技能ID。 技能不管怎樣都是資訊性的：請求總是送到同一個端點，由代理程式負責路由。
 
 ## Authentication {#auth}
 
 | 物業 | 價值 |
 | --- | --- |
 | 標題 | `Authorization: oauth <access-token>` （推薦）。 `Authorization: Bearer <access-token>` 也被接受，且符合代理卡中宣告的 HTTP 承載方案。 |
-| 代幣類型 | 使用者&#x200B;****（使用者情境）存取權杖，適用於使用助理的使用者。代理人會以該學習者的身份回答，利用其目錄可見性、註冊紀錄及已儲存的學習路徑。 |
+| 代幣類型 | 使用者&#x200B;**&#x200B;**（使用者情境）存取權杖，適用於使用助理的使用者。代理人會以該學習者的身份回答，利用其目錄可見性、註冊紀錄及已儲存的學習路徑。 |
 | 令牌格式 | 不透明的繩。 把它當成秘密，不要試圖解析（代理人卡的 `bearerFormat: "JWT"` 提示不適用）。 |
 | 代幣來源 | 帳戶中的 Adobe Learning Manager OAuth 應用程式 — 請參閱 [取得學習者存取權杖](#obtain-token) |
 | 來電者是誰？ | 帳號與學習者僅&#x200B;**從存取權杖中取得**。標頭或請求內文中不需要帳號或使用者識別碼，且任何已傳送的識別碼都會被忽略。 |
@@ -268,15 +268,15 @@ curl --no-buffer '<endpoint from supportedInterfaces>' \
 | --- | --- | --- |
 | `TASK_STATE_WORKING` | 答案正在產生中。 | 繼續看直播吧。 |
 | `TASK_STATE_COMPLETED` | 轉彎完成。 | 顯示答案。 如需後續查詢，請發送一則包含相同`contextId`且&#x200B;**否**`taskId`的訊息。 |
-| `TASK_STATE_INPUT_REQUIRED` | 客服人員問了學習者一些問題，然後在等待（這在學習路徑對話中很常見）。 | 顯示問題。 將學習者的回覆寄出，並附上相同的`contextId` **** `taskId`與相同的。 |
+| `TASK_STATE_INPUT_REQUIRED` | 客服人員問了學習者一些問題，然後在等待（這在學習路徑對話中很常見）。 | 顯示問題。 將學習者的回覆寄出，並附上相同的`contextId` **&#x200B;**&#x200B;`taskId`與相同的。 |
 | `TASK_STATE_FAILED` / `TASK_STATE_REJECTED` / `TASK_STATE_CANCELED` | 回合結束時沒有答案。 | 顯示錯誤並讓學習者重試。 |
 | 其他狀態（例如 `TASK_STATE_AUTH_REQUIRED`、 `TASK_STATE_UNSPECIFIED`） | 此代理目前未使用。 | 如果收到，就把它當作回合結束，並指出錯誤。 |
 
 僅包含 的 `contextId` 後續訊息仍保留對話紀錄，但會啟動新的任務。 `TASK_STATE_COMPLETED` 是一回合的結束，不一定是多回合對話的結束。
 
-你之後可以用 （） 擷取任務`GetTask`，回傳任務的全且 `artifacts``history` 。`{"id": "<taskId>"}`如果只需要目前狀態，則加入 `"historyLength": 0` ： `history` 則為空或不存在。 以 （`{"id": "<taskId>"}`） 取消執行中的任務`CancelTask`;它會回傳任務 `TASK_STATE_CANCELED`。
+你之後可以用 （） 擷取任務`GetTask`，回傳任務的全且 `artifacts`&#x200B;`history` 。`{"id": "<taskId>"}`如果只需要目前狀態，則加入 `"historyLength": 0` ： `history` 則為空或不存在。 以 （`{"id": "<taskId>"}`） 取消執行中的任務`CancelTask`;它會回傳任務 `TASK_STATE_CANCELED`。
 
-**響應形狀因方法而異。** `GetTask`並直接`CancelTask`*返回任務*。`result``SendMessage` 包裹於 `result.task`：
+**響應形狀因方法而異。** `GetTask`並直接`CancelTask`*返回任務*。`result`&#x200B;`SendMessage` 包裹於 `result.task`：
 
 ```
 // GetTask / CancelTask
@@ -291,7 +291,7 @@ curl --no-buffer '<endpoint from supportedInterfaces>' \
 
 ## 閱讀串流回應
 
-回應是伺服器發送事件。 每個事件都是一行以 JSON-RPC `data:` 回應開頭;事件之間以空白行分隔。 事件可以使用`\r\n`行尾——兩者皆作為分隔符處理`\r\n\r\n``\n\n`。網路讀取可以分割或合併事件，因此先緩衝直到完整事件到達，然後解析其 JSON。
+回應是伺服器發送事件。 每個事件都是一行以 JSON-RPC `data:` 回應開頭;事件之間以空白行分隔。 事件可以使用`\r\n`行尾——兩者皆作為分隔符處理`\r\n\r\n`&#x200B;`\n\n`。網路讀取可以分割或合併事件，因此先緩衝直到完整事件到達，然後解析其 JSON。
 
 在下方的簡化範例中，長事件會被換行，並 `…` 標記省略的內容以提升閱讀性。 在 Wire 上，每個事件都是一行包含完整 JSON 的單 `data:` 行。
 
@@ -346,7 +346,7 @@ data: {"jsonrpc":"2.0","id":"1","result":{"statusUpdate":{"taskId":"<taskId>","c
 }
 ```
 
-答案不&#x200B;**在**`status.message`中。建置方式與串流相同：將條目`history`部分依序連接`text``ROLE_AGENT`，跳過與空`metadata.isFullResponse: true`項目的條目（`history`可包含 無或 `parts`的`role`裸`{}`物件）。閱讀每件&#x200B;**`citations`文物的引用**，並依引用編號合併。在非串流式回答中，引用的假象通常都帶有 `isFullResponse: true`，因此 **不要跳過，**&#x200B;否則答案將沒有來源。
+答案不&#x200B;**在**`status.message`中。建置方式與串流相同：將條目`history`部分依序連接`text`&#x200B;`ROLE_AGENT`，跳過與空`metadata.isFullResponse: true`項目的條目（`history`可包含 無或 `parts`的`role`裸`{}`物件）。閱讀每件&#x200B;**`citations`文物的引用**，並依引用編號合併。在非串流式回答中，引用的假象通常都帶有 `isFullResponse: true`，因此 **不要跳過，**&#x200B;否則答案將沒有來源。
 
 **多回合任務。** 當您回覆正在等待輸入的任務（相同 `taskId`），回傳 `history` 時仍包含該任務先前回合的代理訊息。 學習者自己的訊息不包含在內。 若要只顯示新答案，請記住該任務先前回應有多少 `history` 條目，並只處理該位置之後的條目。
 
@@ -375,7 +375,7 @@ data: {"jsonrpc":"2.0","id":"1","result":{"statusUpdate":{"taskId":"<taskId>","c
 
 ### 結構化框架
 
-除了文字與引用外，代理程式還能將結構化框架作為狀態訊息中的 JSON 資料部分或命名的產物傳送。 在文物`name``data.type`或 上派遣，並保持文字和框架依照抵達順序。忽略你不認識的類型。 在合併副本中，幀也會在回合結束時重複出現 `isFullResponse: true` ;跳過該副本（如同文字）可避免重複顯示。 （引用為例外——詳見上文。）
+除了文字與引用外，代理程式還能將結構化框架作為狀態訊息中的 JSON 資料部分或命名的產物傳送。 在文物`name`&#x200B;`data.type`或 上派遣，並保持文字和框架依照抵達順序。忽略你不認識的類型。 在合併副本中，幀也會在回合結束時重複出現 `isFullResponse: true` ;跳過該副本（如同文字）可避免重複顯示。 （引用為例外——詳見上文。）
 
 | 類型 | 其中 | 目的 |
 | --- | --- | --- |
@@ -387,7 +387,7 @@ data: {"jsonrpc":"2.0","id":"1","result":{"statusUpdate":{"taskId":"<taskId>","c
 
 ## 詢問特定學習物件
 
-若要總結、詢問或比較特定學習物件，首先使用 Adobe Learning Manager 搜尋 API 識別它們，然後在訊息中以佔位符`{1}``{2}`、、...以及定義每個佔位符的 JSON 資料部分來引用它們。
+若要總結、詢問或比較特定學習物件，首先使用 Adobe Learning Manager 搜尋 API 識別它們，然後在訊息中以佔位符`{1}`&#x200B;`{2}`、、...以及定義每個佔位符的 JSON 資料部分來引用它們。
 
 ### &#x200B;1. 尋找學習對象
 
@@ -414,7 +414,7 @@ curl --get 'https://<your-alm-domain>/primeapi/v2/search' \
 | `loId` | `data[].relationships.model.data.id` （備用 `data[].id`） | `course:1234567` |
 | `loType` | `data[].attributes.modelSubType` | `course` |
 | `name` | `data[].attributes.name` | 資料分析導論 |
-| `instanceId` | 尋找`included[]`與`type: "learningObject"`相同的`id``loId`條目。它的 `relationships.instances.data[].id` 值用來識別實例。 在包含 `type: "learningObjectInstance"`的條目中查找這些 id`included[]`，並偏好帶有 `isDefault: true` 和 `state: "Active"`的那個。建議但可選：若沒有預設的啟用實例，請使用任一啟用實例或省略 `instanceId`;代理程式仍會從學習物件回應。 | `course:1234567_7654321` |
+| `instanceId` | 尋找`included[]`與`type: "learningObject"`相同的`id`&#x200B;`loId`條目。它的 `relationships.instances.data[].id` 值用來識別實例。 在包含 `type: "learningObjectInstance"`的條目中查找這些 id`included[]`，並偏好帶有 `isDefault: true` 和 `state: "Active"`的那個。建議但可選：若沒有預設的啟用實例，請使用任一啟用實例或省略 `instanceId`;代理程式仍會從學習物件回應。 | `course:1234567_7654321` |
 
 ### &#x200B;2. 在訊息中引用它
 
@@ -529,7 +529,7 @@ curl --get 'https://<your-alm-domain>/primeapi/v2/search' \
 
 | 主題 | 詳細資訊 |
 | --- | --- |
-| 速率限制 | 每位學員的申請有速率限制。 精確限制未公開，且可能變更;設計為單一互動學習器（一次只請求一個，等待每個答案），並依錯誤說明[](#errors)處理 HTTP 429。 |
+| 速率限制 | 每位學員的申請有速率限制。 精確限制未公開，且可能變更;設計為單一互動學習器（一次只請求一個，等待每個答案），並依錯誤說明[&#128279;](#errors)處理 HTTP 429。 |
 | 回應時間 | 通常需 5–30 秒;學習路徑步驟可能更長。 使用至少 120 秒的用戶端逾時。 |
 | 輸入 | 文字，以及用於學習物件參考的 JSON 資料部分。 不支援檔案、映像及原始位元組部分。 |
 | 交通 | 僅限 JSON-RPC over HTTPS 版本。 不提供 REST 與 gRPC 綁定。 |
@@ -556,12 +556,12 @@ curl --get 'https://<your-alm-domain>/primeapi/v2/search' \
 2. 發送 `Authorization: oauth <token>`;在 HTTP 401 上重新整理權杖並重試一次，然後請學習者登入。 切勿硬編碼或記錄令牌，也不要將它們放入網址，或複製瀏覽器 Cookie。
 3. 傳送 `A2A-Version: 1.0` 並使用 1.0 的方法名稱與訊息格式（或一致使用 0.3）。
 4. 為每個請求產生新的 `id` 。`messageId`
-5. 第一回合省略 `contextId` ;回來的回合則重複使用以作後續行動。 僅在回覆 時才新增`taskId``INPUT_REQUIRED`。
+5. 第一回合省略 `contextId` ;回來的回合則重複使用以作後續行動。 僅在回覆 時才新增`taskId`&#x200B;`INPUT_REQUIRED`。
 6. 獨立解析每個 SSE `data:` 事件;接受 `\r\n` 行尾。
 7. 將答案文字片段依序附加，並跳過文字與框架。`isFullResponse: true`
 8. 透過每個&#x200B;**`citations`工件（包括`isFullResponse: true`一個）解析`[^n]`標記**，並以標記編號為鍵;支援學習物件與文件引用。
 9. 使用你的 OAuth 應用程式中的學習者存取權杖，用該刷新權杖重新整理，並將其視為不透明（非 JWT）。
-10. 讀取任務`result.task``SendMessage`，但直接從 `result` 讀取 /`CancelTask`。`GetTask`
+10. 讀取任務`result.task`&#x200B;`SendMessage`，但直接從 `result` 讀取 /`CancelTask`。`GetTask`
 11. 依工件名稱 `data.type`或 ;保持其順序;忽略未知類型。
 12. 將 `TASK_STATE_COMPLETED`、 `TASK_STATE_INPUT_REQUIRED`、 `TASK_STATE_FAILED`及 `TASK_STATE_CANCELED` `TASK_STATE_REJECTED` 視為回合結束 （0.3： `"final": true`）。
 13. 當錯誤存在時，請依 ErrorInfo `reason` 處理;否則請在 `error.code`HTTP 429 上退一步;並至少使用逾時 120 秒。

@@ -57,7 +57,7 @@ MCP 伺服器始終具有學習者範圍，因此沒有可選擇的範圍。
 
 >[!IMPORTANT]
 >
->在重新導向網域中&#x200B;****&#x200B;僅輸入網域，而非完整的回調 URL。例如，在回調 URL https://claude.ai/api/mcp/auth_callback 中輸入 https://claude.ai。 對於像 https://chatgpt.com/connector/oauth/\ 這樣的 ChatGPT 回調 URL&lt;id\>，請輸入 https://chatgpt.com。 &lt;/id\>表格中的完整回調 URL 僅供參考。
+>在重新導向網域中&#x200B;**&#x200B;**&#x200B;僅輸入網域，而非完整的回調 URL。例如，在回調 URL https://claude.ai/api/mcp/auth_callback 中輸入 https://claude.ai。 對於像 https://chatgpt.com/connector/oauth/\ 這樣的 ChatGPT 回調 URL&lt;id\>，請輸入 https://chatgpt.com。 &lt;/id\>表格中的完整回調 URL 僅供參考。
 
 如果你列出所有 MCP 的轉址網域，一個 MCP 伺服器可以服務多個 AI 助理。 若要撤銷某位助理的存取權而不影響其他助理，請為每位助理建立獨立的 MCP 伺服器。 所有伺服器使用相同的 MCP 伺服器 URL。
 
@@ -76,7 +76,7 @@ MCP 伺服器始終具有學習者範圍，因此沒有可選擇的範圍。
 ### 連接 Claude Pro 或 Max
 
 1. 在 Claude 中，前往 **「自訂** > **連接器**」。
-2. 選取新增&#x200B;****（+），然後選擇&#x200B;**新增自訂連接器**。
+2. 選取新增&#x200B;**&#x200B;**（+），然後選擇&#x200B;**新增自訂連接器**。
 3. 輸入連接器詳細資訊，然後選擇 **「繼續**」：
 
    * **名稱：** 輸入學習者熟悉的名稱，例如 Adobe Learning Manager。
@@ -97,7 +97,7 @@ MCP 伺服器始終具有學習者範圍，因此沒有可選擇的範圍。
 1. 在 Claude 中，以組織擁有者或擁有管理連接器權限的成員身分登入。
 2. 前往&#x200B;**「組織設定**」>**「連接器」。**
 3. 選擇 **新增**，將滑鼠移至 **自訂**，然後選擇 **「網頁**」。
-4. 輸入名稱與 MCP 伺服器 URL，然後依&#x200B;****&#x200B;照前述步驟第 4 和第 5 步驟設定驗證與 **OAuth 用戶端**。
+4. 輸入名稱與 MCP 伺服器 URL，然後依&#x200B;**&#x200B;**&#x200B;照前述步驟第 4 和第 5 步驟設定驗證與 **OAuth 用戶端**。
 5. 選擇 **新增**。
 
 連接器現已可供您的組織使用。 每位成員選擇「 **連線** 」，並以自己的帳號登入 Learning Manager。
@@ -125,7 +125,7 @@ MCP 伺服器始終具有學習者範圍，因此沒有可選擇的範圍。
 
    通常你不需要更改 OAuth 端點。 如果 ChatGPT 要求，請使用：Auth URL [https://\[alm-host\]/oauth/o/authorize](https://[alm-host]/oauth/o/authorize)、Token URL [https://\[alm-host\]/oauth/token](https://[alm-host]/oauth/token)、Registration URL empty、Resource [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp)、scope learner:write。
 
-8. 選擇&#x200B;**「我了解並想繼續」，然後點選**「建立&#x200B;****」。
+8. 選擇&#x200B;**「我了解並想繼續」，然後點選**「建立&#x200B;**&#x200B;**」。
 9. 在「連線&#x200B;**」**&#x200B;視窗中，點選&#x200B;**「繼續**」並登入 ALM。視窗應顯示 *「已由您的管理員*&#x200B;核准」。
 10. 將外掛提供給工作區中的目標使用者使用。
 
