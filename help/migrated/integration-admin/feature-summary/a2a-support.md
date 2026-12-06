@@ -164,7 +164,7 @@ Adobe Learning Manager 的公開代理人卡宣稱三種不同的技能。 每�
 
 ### 取得學習者存取權杖 {#obtain-token}
 
-A2A 端點採用標準的 Adobe Learning Manager OAuth 2.0 授權碼流程。 所有 OAuth URL 都與代理卡相同 `<your-alm-domain>` 。 完整細節請參閱 [開發者手冊](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)。
+A2A 端點採用標準的 Adobe Learning Manager OAuth 2.0 授權碼流程。 所有 OAuth URL 都與代理卡相同 `<your-alm-domain>` 。 完整細節請參閱 [開發者手冊](https://experienceleague.adobe.com/zh-hant/docs/learning-manager/using/integration/developer-manual)。
 
 1. **註冊申請。** 整合管理員會在 Adobe Learning Manager（*應用程式→註冊*&#x200B;的整合管理員→建立應用程式），並附有您的重新導向 URL 及範圍 `learner:read` 與 `learner:write`。 `learner:write` 用於改變學習者資料的動作，例如儲存個人化學習路徑。 注意 `client_id` 和 `client_secret`。
 2. **請讓學習者登入。**
