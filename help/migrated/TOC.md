@@ -3,9 +3,9 @@ user-guide-title: Adobe Learning Manager 指南
 breadcrumb-title: Learning Manager
 user-guide-description: Adobe Learning Manager 文件
 nudge: true
-source-git-commit: a5927951997c5901a39d8c8c040d9996eca4435f
+source-git-commit: 4eebb1521dcc68588d33c9ed4e73b60566b058d7
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1952'
 ht-degree: 1%
 ---
 
@@ -179,6 +179,7 @@ ht-degree: 1%
   * [遷移手冊](integration-admin/feature-summary/migration-manual.md)
   * [ALM-Workfront 取消/更新觸發器](integration-admin/feature-summary/alm-workfront-cancellation.md)
   * [透過 Adobe Connect 錄影檢視追蹤出席情況](integration-admin/feature-summary/track-attendance-through-adobe-connect.md)
+  * [Agent2Agent 對 ALM 的支援](integration-admin/feature-summary/a2a-support.md)
   * Learning Manager 連接器 {#connectors}
     * [連接器概覽](integration-admin/feature-summary/connectors.md)
     * [ADFS 連接器](integration-admin/feature-summary/adfs-connector.md)
